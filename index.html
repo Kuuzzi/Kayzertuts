@@ -5,19 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>kayzer — tutorials</title>
   <meta name="description" content="A short shelf of guides and tools. Pick one.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
+
   <main>
-    <header>
-      <h1>kayzer — tutorials</h1>
-      <p>a short shelf of guides and tools. pick one.</p>
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="mark">kayzer</span>
+        <span class="issue">vol. 01 — a shelf of guides</span>
+      </div>
+      <h1>
+        <span class="line">the shelf</span>
+        <span class="line thin">guides, tools, and the odd script.</span>
+      </h1>
+      <p class="deck">Pick one. Each card is a door. Some doors aren't hung yet — those read <em>pending</em> and won't open till they are.</p>
     </header>
 
-    <ul id="tutorials" class="tutorials"></ul>
+    <section class="shelf" aria-label="tutorials">
+      <div class="spine" aria-hidden="true"></div>
+      <ul id="tutorials" class="tutorials"></ul>
+    </section>
 
-    <footer>
-      <span>set at the Quoin, for the author.</span>
+    <footer class="colophon">
+      <span>set at the quoin, for the author.</span>
+      <span class="dash">—</span>
+      <span>the press doesn't read.</span>
     </footer>
   </main>
 
