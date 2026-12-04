@@ -1,43 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>kayzer — tutorials</title>
-  <meta name="description" content="A short shelf of guides and tools. Pick one.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>// the drop — tutorials</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
 
-  <main>
-    <header class="masthead">
-      <div class="masthead-top">
-        <span class="mark">kayzer</span>
-        <span class="issue">vol. 01 — a shelf of guides</span>
-      </div>
-      <h1>
-        <span class="line">the shelf</span>
-        <span class="line thin">guides, tools, and the odd script.</span>
-      </h1>
-      <p class="deck">Pick one. Each card is a door. Some doors aren't hung yet — those read <em>pending</em> and won't open till they are.</p>
-    </header>
+<div class="scanline" aria-hidden="true"></div>
 
-    <section class="shelf" aria-label="tutorials">
-      <div class="spine" aria-hidden="true"></div>
-      <ul id="tutorials" class="tutorials"></ul>
-    </section>
+<header class="topbar">
+  <div class="brand">
+    <svg class="anon" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M60 6c-22 0-38 17-38 40 0 10 3 18 8 24l-8 44 20-14h36l20 14-8-44c5-6 8-14 8-24 0-23-16-40-38-40z"/>
+      <circle class="eye" cx="46" cy="52" r="5"/>
+      <circle class="eye" cx="74" cy="52" r="5"/>
+      <path class="smile" d="M44 74c6 6 26 6 32 0"/>
+    </svg>
+    <div>
+      <h1>the_drop<span class="blink">_</span></h1>
+      <p class="tag">tutorials. no account. no trace.</p>
+    </div>
+  </div>
+  <div class="status"><span class="dot"></span>node online</div>
+</header>
 
-    <footer class="colophon">
-      <span>set at the quoin, for the author.</span>
-      <span class="dash">—</span>
-      <span>the press doesn't read.</span>
-    </footer>
-  </main>
+<main class="grid" id="grid">
+  <!-- cards injected by JS -->
+</main>
 
-  <script src="app.js" defer></script>
+<footer class="foot">
+  <p>// nothing here is hosted. all links point outward.</p>
+  <p class="weld">set at the Quoin, for the author.</p>
+</footer>
+
+<!-- one modal shell, reused -->
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal">
+    <button class="close" id="closeBtn" aria-label="close">&times;</button>
+    <h2 id="modalTitle">title</h2>
+    <p class="modal-desc" id="modalDesc">description</p>
+
+    <a class="tg" id="modalTelegram" href="#" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.1 1.1 11.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.4c.9-.3 1.7.2 1.5 1.9z"/></svg>
+      join the telegram
+    </a>
+
+    <p class="disclaimer">
+      heads up before you click: open the shortlink first and let it finish. that redirect
+      is how the admin keeps the lights on and the files free. skipping it just costs everyone
+      else. takes ten seconds — then you land where you were going.
+    </p>
+
+    <a class="golink" id="modalLink" href="#" target="_blank" rel="noopener noreferrer">
+      proceed to the link &rarr;
+    </a>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
