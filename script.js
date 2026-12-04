@@ -3,8 +3,8 @@ const TUTORIALS = [
   {
     title: "Cookie Handling Basics",
     desc: "What cookies actually are, how a session rides on them, and how to pull, read and reuse them in a script — from the set-cookie header to the jar file.",
-    telegram: "#",          // telegram invite
-    link: "#",              // outbound shortlink
+    telegram: "#",          
+    link: "#",              
     tag: "web / session"
   },
   {
