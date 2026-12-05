@@ -3,63 +3,63 @@ const TUTORIALS = [
   {
     title: "Cookie Handling Basics",
     desc: "What cookies actually are, how a session rides on them, and how to pull, read and reuse them in a script — from the set-cookie header to the jar file.",
-    telegram: "#",          
-    link: "#",              
+    telegram: "t.me/kayzerprems",          
+    link: "https://xl.gl/cv1xhF3",              
     tag: "web / session"
   },
   {
-    title: "Cookie Checker — Python Build",
+    title: "Cookie Checker — Python Build (MAINTENANCE)",
     desc: "A small Python tool that takes a cookie string, validates it against a target, and reports live or dead. Reads from a file, writes a clean result table.",
-    telegram: "#",
+    telegram: "t.me/kayzerprems",
     link: "#",
     tag: "python / tooling"
   },
   {
-    title: "Spin Up a Movie Site, Free",
+    title: "Spin Up a Movie Site, Free ",
     desc: "A full HTML, CSS and JS walkthrough — layout, player embed, search, and a static deploy that costs nothing. No framework, no build step.",
-    telegram: "#",
-    link: "#",
+    telegram: "t.me/kayzerprems",
+    link: "https://xl.gl/dT1Ul",
     tag: "html / deploy"
   },
   {
     title: "The Free Movie Site Itself",
     desc: "The finished template from the guide, hosted and ready to fork. Structure, styling and the player wiring are all included.",
-    telegram: "#",
-    link: "#",
+    telegram: "t.me/kayzerprems",
+    link: "https://kayzermov.vercel.app/",
     tag: "template / ready"
   },
   {
-    title: "Movie Downloads — Where to Pull",
+    title: "Movie Downloads — Where to Pull (MAINTENANCE)",
     desc: "A roundup of download sources with notes on format, quality and what each one actually returns. Ranked, not paid.",
-    telegram: "#",
+    telegram: "t.me/kayzerprems",
     link: "#",
     tag: "media / sources"
   },
   {
     title: "Sourcing Cookies — Where They Come From",
     desc: "How cookie lists are gathered and traded, what the fields mean, and how to tell a fresh one from a dead one before you waste time on it.",
-    telegram: "#",
+    telegram: "t.me/kayzerprems",
     link: "#",
     tag: "web / sourcing"
   },
   {
-    title: "AI Jailbreak — The Method",
+    title: "AI Jailbreak — The Method (MAINTENANCE)",
     desc: "How prompt jailbreaks work in practice: role framing, context layering, and the guardrail edges worth testing. Concept and technique, not a magic string.",
-    telegram: "#",
+    telegram: "t.me/kayzerprems",
     link: "#",
     tag: "ai / method"
   },
   {
-    title: "Jailbreak Prompt Pack",
+    title: "Jailbreak Prompt Pack(MAINTENANCE)",
     desc: "A working set of prompt structures you can copy, adapt and chain. Each one annotated with what it does and where it breaks.",
-    telegram: "#",
+    telegram: "t.me/kayzerprems",
     link: "#",
     tag: "ai / prompts"
   },
   {
-    title: "Modded APKs — Downloads",
+    title: "Modded APKs — Downloads (MAINTENANCE)",
     desc: "Where to grab modded builds, how to verify the signature before installing, and the checks that stop a repack from owning your phone.",
-    telegram: "#",
+    telegram: "t.me/kayzerprems",
     link: "#",
     tag: "android / apk"
   }
